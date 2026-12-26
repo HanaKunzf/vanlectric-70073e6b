@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Battery, Sun, Plug, Calculator, ShieldCheck, BookOpen } from "lucide-react";
 import { SiteLayout, Seo } from "@/components/site/SiteLayout";
-import heroImage from "@/assets/hero-van-mountains.png";
+import heroImage from "@/assets/hero-van-mountains.webp";
 import { ContinueLastCard } from "@/components/ui/ContinueLastCard";
 import { PlannerLink } from "@/components/ui/PlannerLink";
 import { hasLastCalculation } from "@/services/localCalculation";

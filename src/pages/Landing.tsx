@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { en } from "@/i18n/en";
-import heroImage from "@/assets/hero-van-mountains.png";
+import heroImage from "@/assets/hero-van-mountains.webp";
 import { SiteFooter } from "@/components/ui/Footer";
 import { BrandIcon, type IconKey } from "@/components/ui/BrandIcon";
 

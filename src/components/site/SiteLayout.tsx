@@ -5,7 +5,7 @@ import { SiteFooterFull } from "./SiteFooterFull";
 import { BackToTop } from "@/components/ui/BackToTop";
 
 const SITE_URL = "https://vanlectric.com";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.svg`;
+const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 const JSONLD_ID = "vanlectric-page-jsonld";
 
 interface SeoProps {
